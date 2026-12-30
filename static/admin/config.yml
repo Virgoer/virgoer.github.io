@@ -1,0 +1,33 @@
+backend:
+  name: github
+  repo: Virgoer/virgoer.github.io
+  branch: source
+  # base_url: https://sveltia-auth.你的子域.workers.dev  # OAuth 中转部署后填这里
+media_folder: static/uploads
+public_folder: /uploads
+locale: zh_Hans
+collections:
+  - name: life
+    label: 生活
+    folder: content/zh/life
+    format: toml-frontmatter
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { name: title, label: 标题, widget: string }
+      - { name: date, label: 日期, widget: datetime }
+      - { name: tags, label: 标签, widget: list, required: false }
+      - { name: slug, label: Slug, widget: string, required: false }
+      - { name: body, label: 正文, widget: markdown }
+  - name: tech
+    label: 技术
+    folder: content/zh/tech
+    format: toml-frontmatter
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { name: title, label: 标题, widget: string }
+      - { name: date, label: 日期, widget: datetime }
+      - { name: tags, label: 标签, widget: list, required: false }
+      - { name: slug, label: Slug, widget: string, required: false }
+      - { name: body, label: 正文, widget: markdown }

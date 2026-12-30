@@ -1,0 +1,33 @@
+name: Build and Deploy Hugo
+on:
+  push:
+    branches: [source]
+permissions:
+  contents: write
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: true
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          submodules: true
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.152.2'
+          extended: true
+      - name: Build
+        run: hugo --gc --minify
+      - name: Fix CNAME for blog domain
+        run: echo "blog.161618.xyz" > public/CNAME
+      - name: Deploy to main branch (GitHub Pages)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
+          publish_branch: main
+          force_orphan: false
+          keep_files: false
