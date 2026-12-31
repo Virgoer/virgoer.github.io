@@ -1,3 +1,4 @@
 User-agent: *
 Disallow: /uploads/
-Sitemap: https://io-oi.me/sitemap.xml
+Disallow: /admin/
+Sitemap: https://blog.161618.xyz/sitemap.xml

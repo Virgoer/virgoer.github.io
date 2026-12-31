@@ -265,19 +265,9 @@ uglyURLs = false
 
     ## 社交欄
     [[menu.socials]]
-        url = "https://github.com/reuixiy"
+        url = "https://github.com/Virgoer"
         name = "GitHub"
         weight = 1
-        pre = "external"
-    [[menu.socials]]
-        url = "https://t.me/yixiuer"
-        name = "Telegram"
-        weight = 2
-        pre = "external"
-    [[menu.socials]]
-        url = "https://reuixiy.notion.site/2f10796bae1a4bddb1276a51d3f2118d"
-        name = "Others"
-        weight = 3
         pre = "external"
 
     ## 連結欄
@@ -285,11 +275,6 @@ uglyURLs = false
         pageref = "/"
         name = "Home"
         weight = 1
-        pre = "internal"
-    [[menu.links]]
-        pageref = "/coldplay/"
-        name = "Coldplay"
-        weight = 2
         pre = "internal"
     [[menu.links]]
         pageref = "/tags/"
@@ -410,7 +395,7 @@ uglyURLs = false
     # 說明：用於 JSON-LD、Open Graph
 
     # 站點的描述
-    siteDescription = "這是一休兒之文術网誌！怎麽記住 reuixiy 呢？其實就是「一休兒」之拼音，不過方向是自右往左！"
+    siteDescription = "LQ 的生活與技術博客。"
     # 說明：用於 HTML 的頭部元資料、JSON-LD、
     #      Open Graph、Atom、RSS
 
@@ -419,7 +404,7 @@ uglyURLs = false
     # 注意：請保持此格式，更改數字
 
     # 站點的推特帳號
-    siteTwitter = "reuixiy"
+    siteTwitter = ""
     # 說明：用於 Twitter Cards
 
 
@@ -1212,9 +1197,9 @@ uglyURLs = false
     #      的優先順序高於此處
 
     # 倉庫地址
-    repoURL = "https://github.com/reuixiy/io-oi.me"
+    repoURL = "https://github.com/Virgoer/virgoer.github.io"
     # 編輯地址
-    repoEditURL = "https://github.com/reuixiy/io-oi.me/blob/main"
+    repoEditURL = "https://github.com/Virgoer/virgoer.github.io/blob/source"
     repoEditURLSuffix = "?plain=1"
 
     # Git 的圖示
@@ -1507,11 +1492,11 @@ uglyURLs = false
     # 404 頁面
 
     # 影片封面
-    fofPoster = "./images/flying-clouds-720p.jpg"
+    fofPoster = ""
 
     # 影片地址
-    fofVideoWebm = "/videos/flying-clouds-720p.webm"
-    fofVideoMp4 = "/videos/flying-clouds-720p.mp4"
+    fofVideoWebm = ""
+    fofVideoMp4 = ""
     # 說明：影片地址可留空（""）
 
 
@@ -1558,17 +1543,17 @@ uglyURLs = false
     # 作者資訊
     [params.author]
         # 名字
-        name = "reuixiy"
+        name = "LQ"
         # 郵箱
-        email = "reuixiy@gmail.com"
+        email = ""
         # 座右銘或簡介
         motto = "Viva La Vida"
         # 頭像
         avatar = "/icons/apple-touch-icon.png"
         # 網站（預設值：baseURL）
-        website = "https://io-oi.me/"
+        website = "https://blog.161618.xyz/"
         # 推特
-        twitter = "reuixiy"
+        twitter = ""
 
 
 
@@ -1617,7 +1602,7 @@ uglyURLs = false
 [languages.en.params]
     contentDir = "content/en"
     homePoetry = ["In the dark night", "Longing for a light of care", "In the daylight", "Desiring for the swallow of a black hole", "’Cause curiosity—seeks for what’s in the darkness"]
-    siteDescription = "Blog of reuixiy in English."
+    siteDescription = "LQ's blog in English."
     listDateFormat = "January 2"
     fontFamilyTitle = "'Amstelvar', serif"
     fontFamilyHeadings = "'Amstelvar', serif"
