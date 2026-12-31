@@ -18,7 +18,15 @@ collections:
     fields:
       - { name: title, label: 标题, widget: string }
       - { name: date, label: 日期, widget: datetime, input_timezone: Asia/Shanghai }
-      - { name: tags, label: 标签, widget: list, required: false }
+      - name: tags
+        label: 标签
+        widget: relation
+        collection: tags
+        value_field: '{{title}}'
+        display_fields: ['{{title}}']
+        search_fields: ['title']
+        multiple: true
+        required: false
       - { name: indent, label: 首行缩进, widget: boolean, required: false, default: false }
       - { name: body, label: 正文, widget: markdown }
   - name: tech
@@ -30,6 +38,24 @@ collections:
     fields:
       - { name: title, label: 标题, widget: string }
       - { name: date, label: 日期, widget: datetime, input_timezone: Asia/Shanghai }
-      - { name: tags, label: 标签, widget: list, required: false }
+      - name: tags
+        label: 标签
+        widget: relation
+        collection: tags
+        value_field: '{{title}}'
+        display_fields: ['{{title}}']
+        search_fields: ['title']
+        multiple: true
+        required: false
       - { name: indent, label: 首行缩进, widget: boolean, required: false, default: false }
       - { name: body, label: 正文, widget: markdown }
+
+  - name: tags
+    label: 标签管理
+    folder: assets/tags
+    format: toml-frontmatter
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { name: title, label: 标签名, widget: string }
+      - { name: body, label: 备注, widget: markdown, required: false }
