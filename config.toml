@@ -4,6 +4,7 @@
 baseURL = "https://blog.161618.xyz/"
 title = "LQ.Blog"
 languageCode = "zh-TW"
+timeZone = "Asia/Shanghai"
 hasCJKLanguage = true
 # 版權資訊（支援 Markdown）
 copyright = "在保留本文作者及本文連結的前提下，非商業用途隨意轉載分享。"
