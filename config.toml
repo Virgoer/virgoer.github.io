@@ -584,7 +584,7 @@ uglyURLs = false
 
     themeColor = "#fff"
     themeColorDark = "#16171d"
-    safariMaskColor = "#fff"
+    safariMaskColor = "#111111"
     msApplicationTileColor = "#fff"
 
 
