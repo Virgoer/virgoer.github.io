@@ -15,7 +15,7 @@ collections:
     slug: "{{slug}}"
     fields:
       - { name: title, label: 标题, widget: string }
-      - { name: date, label: 日期, widget: datetime }
+      - { name: date, label: 日期, widget: datetime, input_timezone: Asia/Shanghai }
       - { name: tags, label: 标签, widget: list, required: false }
       - { name: slug, label: Slug, widget: string, required: false }
       - { name: indent, label: 首行缩进, widget: boolean, required: false, default: false }
@@ -28,7 +28,7 @@ collections:
     slug: "{{slug}}"
     fields:
       - { name: title, label: 标题, widget: string }
-      - { name: date, label: 日期, widget: datetime }
+      - { name: date, label: 日期, widget: datetime, input_timezone: Asia/Shanghai }
       - { name: tags, label: 标签, widget: list, required: false }
       - { name: slug, label: Slug, widget: string, required: false }
       - { name: indent, label: 首行缩进, widget: boolean, required: false, default: false }
