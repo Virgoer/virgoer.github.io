@@ -6,18 +6,19 @@ backend:
 media_folder: static/uploads
 public_folder: /uploads
 locale: zh_Hans
+slug:
+  timezone: local
 collections:
   - name: life
     label: 生活
     folder: content/zh/life
     format: toml-frontmatter
     create: true
-    slug: "{{slug}}"
+    slug: "{{date | date('YYYY-MM-DD-HHmm')}}"
     fields:
       - { name: title, label: 标题, widget: string }
       - { name: date, label: 日期, widget: datetime, input_timezone: Asia/Shanghai }
       - { name: tags, label: 标签, widget: list, required: false }
-      - { name: slug, label: Slug, widget: string, required: false }
       - { name: indent, label: 首行缩进, widget: boolean, required: false, default: false }
       - { name: body, label: 正文, widget: markdown }
   - name: tech
@@ -25,11 +26,10 @@ collections:
     folder: content/zh/tech
     format: toml-frontmatter
     create: true
-    slug: "{{slug}}"
+    slug: "{{date | date('YYYY-MM-DD-HHmm')}}"
     fields:
       - { name: title, label: 标题, widget: string }
       - { name: date, label: 日期, widget: datetime, input_timezone: Asia/Shanghai }
       - { name: tags, label: 标签, widget: list, required: false }
-      - { name: slug, label: Slug, widget: string, required: false }
       - { name: indent, label: 首行缩进, widget: boolean, required: false, default: false }
       - { name: body, label: 正文, widget: markdown }
