@@ -3,7 +3,7 @@ title = "ABOUT"
 date = "2024-09-20T17:10:00+08:00"
 +++
 
-<iframe src="https://gateway.pinata.cloud/ipfs/QmZgXJwFNRAyUEuU36jReXtyjESeTWEGZpcJGuWSnbRTf1" width="560" height="315" frameborder="0" allowfullscreen></iframe>
+<video controls preload="metadata" style="width:100%;max-width:560px;aspect-ratio:16/9;background:#000" src="https://vps.161618.xyz/blog-video/viva-la-vida.mp4"></video>
 
 <h2 class="viva-la-vida">Viva La Vida</h2>
 
