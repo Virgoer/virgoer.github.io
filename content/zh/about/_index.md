@@ -29,4 +29,4 @@ Sweep the streets I used to own</em></p>
 
 如果你在浏览博客的过程中发现了任何问题（如错别字），可以通过邮件，邮箱地址：[mrlinqian@outlook.com](mailto:mrlinqian@outlook.com)。
 
-另，博客使用【思源】写作，由 [Hugo](https://gohugo.io/) 驱动，主题是 [MemE](https://github.com/reuixiy/hugo-theme-meme)，源码在 [GitHub](https://github.com/reuixiy/io-oi.me) 上，目前通过 [GitHub Actions](https://github.com/Virgoer/hugo-main/actions) 进行持续构建、持续部署，非常感谢 [reuixiy](https://io-oi.me/about/)我几乎就是源码copy下来的。
+另，博客由 [Hugo](https://gohugo.io/) 驱动，主题是 [MemE](https://github.com/reuixiy/hugo-theme-meme)，源码在 [GitHub](https://github.com/Virgoer/virgoer.github.io) 上，通过 [GitHub Actions](https://github.com/Virgoer/virgoer.github.io/actions) 自动构建部署，后台使用 Sveltia CMS 写作。感谢主题作者 [reuixiy](https://github.com/reuixiy)。
